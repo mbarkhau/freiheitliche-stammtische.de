@@ -6800,6 +6800,26 @@
     "link_qr": "img/qr_c62528274506de02b4e0948ad257e1e010b46a0a_v2.png"
   },
   {
+    "name": "Hayek Club Münster",
+    "plz": "48143",
+    "state": "DE-NW",
+    "city": "Münster",
+    "city_dist": 0.2,
+    "coords": [
+      51.9604439,
+      7.6262442
+    ],
+    "date": "2027-01-22",
+    "dow": "Fr.",
+    "time": "18:00",
+    "orga": "Hayek Club",
+    "orga_www": "https://www.hayekmuenster.de/",
+    "kontakt": "Christophe Lüttmann",
+    "e-mail": "hayek@mail.de",
+    "link": null,
+    "link_qr": null
+  },
+  {
     "name": "Team Freiheit Clubabend Hannover",
     "plz": "30159",
     "state": "DE-NI",
