@@ -6200,6 +6200,46 @@
     "link_qr": "img/qr_527df4bd7d52679b58d8ef96bff71b8216d954a0_v2.png"
   },
   {
+    "name": "Freiheitlicher Stammtisch Reutlingen",
+    "plz": "72760",
+    "state": "DE-BW",
+    "city": "Reutlingen",
+    "city_dist": 2.2,
+    "coords": [
+      48.5113952,
+      9.20387
+    ],
+    "date": "2026-12-15",
+    "dow": "Di.",
+    "time": "18:00",
+    "orga": "Unabhängig",
+    "orga_www": "freiheitliche-stammtische.de",
+    "kontakt": "Markus Pöschl",
+    "e-mail": "markus.rt@proton.me",
+    "link": "https://t.me/+qsiIUvUG3tYxZWRi",
+    "link_qr": "img/qr_c62528274506de02b4e0948ad257e1e010b46a0a_v2.png"
+  },
+  {
+    "name": "Libertärer Stammtisch München",
+    "plz": "80539",
+    "state": "DE-BY",
+    "city": "München",
+    "city_dist": 0.9,
+    "coords": [
+      48.1443613,
+      11.5810699
+    ],
+    "date": "2026-12-15",
+    "dow": "Di.",
+    "time": "19:00",
+    "orga": "DIE LIBERTÄREN",
+    "orga_www": "https://die-libertaeren.de/",
+    "kontakt": "Florian Handwerker",
+    "e-mail": "florian.handwerker@die-libertaeren.de",
+    "link": null,
+    "link_qr": null
+  },
+  {
     "name": "Libertärer Stammtisch Mittelhessen",
     "plz": "35396",
     "state": "DE-HE",
@@ -6278,26 +6318,6 @@
     "e-mail": "info@stefanie-philipp.com",
     "link": null,
     "link_qr": null
-  },
-  {
-    "name": "Freiheitlicher Stammtisch Reutlingen",
-    "plz": "72760",
-    "state": "DE-BW",
-    "city": "Reutlingen",
-    "city_dist": 2.2,
-    "coords": [
-      48.5113952,
-      9.20387
-    ],
-    "date": "2026-12-17",
-    "dow": "Do.",
-    "time": "18:00",
-    "orga": "Unabhängig",
-    "orga_www": "freiheitliche-stammtische.de",
-    "kontakt": "Markus Pöschl",
-    "e-mail": "markus.rt@proton.me",
-    "link": "https://t.me/+qsiIUvUG3tYxZWRi",
-    "link_qr": "img/qr_c62528274506de02b4e0948ad257e1e010b46a0a_v2.png"
   },
   {
     "name": "Libertärer Stammtisch Berlin",
@@ -6471,7 +6491,7 @@
     ],
     "date": "2027-01-06",
     "dow": "Mi.",
-    "time": "18:30",
+    "time": "18:00",
     "orga": "Unabhängig",
     "orga_www": null,
     "kontakt": "Claudia Heipertz",
