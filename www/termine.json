@@ -5313,9 +5313,9 @@
     "dow": "Sa.",
     "time": "09:30",
     "orga": "Hayek Club",
-    "orga_www": "www.hayek.de",
-    "kontakt": "www.hayek.de",
-    "e-mail": "www.hayek.de",
+    "orga_www": "https://hayek.de/",
+    "kontakt": null,
+    "e-mail": null,
     "link": null,
     "link_qr": null
   },
